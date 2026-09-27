@@ -32,3 +32,5 @@
 04.05.2026 - release Privileges
 
 06.07.2026 - crash
+
+13.09.2026 - have bug
