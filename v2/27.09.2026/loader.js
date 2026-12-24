@@ -1,5 +1,5 @@
 (function () {
-  const BASE_URL = "https://cdn.jsdelivr.net/gh/kreker0001/timerust-frontend/v2/27.09.2026/";
+  const BASE_URL = "https://cdn.jsdelivr.net/gh/kreker0001/timerust-frontend@main/v2/27.09.2026/";
 
   // Core.js грузится и выполняется ПЕРВЫМ — остальные модули сразу зовут window.TMCore.*
   const CORE_MODULE = "6c3nYObtRjLn.js";
